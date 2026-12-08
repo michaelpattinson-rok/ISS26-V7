@@ -1,0 +1,66 @@
+<?xml version='1.0' encoding='utf-8'?>
+<mxfile host="app.diagrams.net" compressed="false">
+  <diagram id="iss26a-v7" name="Experiment overview">
+    <mxGraphModel grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1200" pageHeight="555" background="#FFFFFF" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="title" parent="1" vertex="1" value="&lt;b&gt;&lt;font style=&quot;font-size: 32px&quot;&gt;ISS26A V7  |  How a hit becomes a count&lt;/font&gt;&lt;/b&gt;&lt;br&gt;Four stations share the same detector geometry. Three hold material samples and one stays empty for comparison." style="html=1;whiteSpace=wrap;fontFamily=Helvetica;verticalAlign=middle;spacing=5;fontSize=15;text;align=left;strokeColor=none;fillColor=none;fontColor=#193A42;">
+          <mxGeometry x="40" y="18" width="1110" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="upper" parent="1" vertex="1" value="&lt;b&gt;&lt;font style=&quot;font-size: 19px&quot;&gt;Four upper detectors&lt;/font&gt;&lt;/b&gt;&lt;br&gt;FDS100 photodiodes&lt;br&gt;One above each sample position" style="html=1;whiteSpace=wrap;fontFamily=Helvetica;verticalAlign=middle;spacing=5;fontSize=15;rounded=1;arcSize=10;align=center;strokeWidth=1.5;fillColor=#E8F4F0;strokeColor=#6BA496;fontColor=#184E49;">
+          <mxGeometry x="45" y="133" width="275" height="92" as="geometry" />
+        </mxCell>
+        <mxCell id="sample" parent="1" vertex="1" value="&lt;b&gt;&lt;font style=&quot;font-size: 19px&quot;&gt;Sample positions&lt;/font&gt;&lt;/b&gt;&lt;br&gt;1  PP          2  Spectrum HDPE&lt;br&gt;3  Neat HDPE          4  Empty" style="html=1;whiteSpace=wrap;fontFamily=Helvetica;verticalAlign=middle;spacing=5;fontSize=15;rounded=1;arcSize=10;align=center;strokeWidth=1.5;fillColor=#FAF3E7;strokeColor=#C6AB7B;fontColor=#674B29;">
+          <mxGeometry x="45" y="261" width="275" height="92" as="geometry" />
+        </mxCell>
+        <mxCell id="lower" parent="1" vertex="1" value="&lt;b&gt;&lt;font style=&quot;font-size: 19px&quot;&gt;Four lower detectors&lt;/font&gt;&lt;/b&gt;&lt;br&gt;FDS1010 photodiodes&lt;br&gt;One below each sample position" style="html=1;whiteSpace=wrap;fontFamily=Helvetica;verticalAlign=middle;spacing=5;fontSize=15;rounded=1;arcSize=10;align=center;strokeWidth=1.5;fillColor=#E8F4F0;strokeColor=#6BA496;fontColor=#184E49;">
+          <mxGeometry x="45" y="389" width="275" height="92" as="geometry" />
+        </mxCell>
+        <mxCell id="daughter" parent="1" vertex="1" value="&lt;b&gt;&lt;font style=&quot;font-size: 19px&quot;&gt;Daughterboard electronics&lt;/font&gt;&lt;/b&gt;&lt;br&gt;Amplify and shape each upper hit.&lt;br&gt;A discriminator sends a digital pulse." style="html=1;whiteSpace=wrap;fontFamily=Helvetica;verticalAlign=middle;spacing=5;fontSize=15;rounded=1;arcSize=10;align=center;strokeWidth=1.5;fillColor=#ECF2F7;strokeColor=#7F9EAF;fontColor=#22455D;">
+          <mxGeometry x="385" y="133" width="310" height="92" as="geometry" />
+        </mxCell>
+        <mxCell id="mother" parent="1" vertex="1" value="&lt;b&gt;&lt;font style=&quot;font-size: 19px&quot;&gt;Motherboard electronics&lt;/font&gt;&lt;/b&gt;&lt;br&gt;Amplify and shape each lower hit.&lt;br&gt;A discriminator sends a digital pulse." style="html=1;whiteSpace=wrap;fontFamily=Helvetica;verticalAlign=middle;spacing=5;fontSize=15;rounded=1;arcSize=10;align=center;strokeWidth=1.5;fillColor=#ECF2F7;strokeColor=#7F9EAF;fontColor=#22455D;">
+          <mxGeometry x="385" y="389" width="310" height="92" as="geometry" />
+        </mxCell>
+        <mxCell id="capture" parent="1" vertex="1" value="&lt;b&gt;&lt;font style=&quot;font-size: 19px&quot;&gt;MicroLab counts hits&lt;/font&gt;&lt;/b&gt;&lt;br&gt;Read all eight digital channels.&lt;br&gt;Pair upper and lower hits by station." style="html=1;whiteSpace=wrap;fontFamily=Helvetica;verticalAlign=middle;spacing=5;fontSize=15;rounded=1;arcSize=10;align=center;strokeWidth=1.5;fillColor=#194F54;strokeColor=#194F54;fontColor=#FFFFFF;">
+          <mxGeometry x="852" y="220" width="300" height="105" as="geometry" />
+        </mxCell>
+        <mxCell id="record" parent="1" vertex="1" value="&lt;b&gt;&lt;font style=&quot;font-size: 19px&quot;&gt;30 day record&lt;/font&gt;&lt;/b&gt;&lt;br&gt;Store counts, valid time and temperatures.&lt;br&gt;Compare each material with the empty seat." style="html=1;whiteSpace=wrap;fontFamily=Helvetica;verticalAlign=middle;spacing=5;fontSize=15;rounded=1;arcSize=10;align=center;strokeWidth=1.5;fillColor=#F1F5F4;strokeColor=#91A8A3;fontColor=#234D4B;">
+          <mxGeometry x="852" y="389" width="300" height="92" as="geometry" />
+        </mxCell>
+        <mxCell id="us" parent="1" edge="1" source="upper" target="daughter" value="" style="edgeStyle=none;rounded=0;html=1;endArrow=block;endFill=1;strokeColor=#486C75;strokeWidth=2;fontColor=#365660;fontFamily=Helvetica;fontSize=13;labelBackgroundColor=#FFFFFF;exitX=1;exitY=0.5;entryX=0;entryY=0.5;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="ls" parent="1" edge="1" source="lower" target="mother" value="" style="edgeStyle=none;rounded=0;html=1;endArrow=block;endFill=1;strokeColor=#486C75;strokeWidth=2;fontColor=#365660;fontFamily=Helvetica;fontSize=13;labelBackgroundColor=#FFFFFF;exitX=1;exitY=0.5;entryX=0;entryY=0.5;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="uw" parent="1" edge="1" source="daughter" target="capture" value="" style="edgeStyle=none;rounded=0;html=1;endArrow=block;endFill=1;strokeColor=#486C75;strokeWidth=2;fontColor=#365660;fontFamily=Helvetica;fontSize=13;labelBackgroundColor=#FFFFFF;exitX=1;exitY=0.5;entryX=0;entryY=0.25;">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="775" y="179" />
+              <mxPoint x="775" y="246.25" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="lw" parent="1" edge="1" source="mother" target="capture" value="" style="edgeStyle=none;rounded=0;html=1;endArrow=block;endFill=1;strokeColor=#486C75;strokeWidth=2;fontColor=#365660;fontFamily=Helvetica;fontSize=13;labelBackgroundColor=#FFFFFF;exitX=1;exitY=0.5;entryX=0;entryY=0.75;">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="775" y="435" />
+              <mxPoint x="775" y="298.75" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="store" parent="1" edge="1" source="capture" target="record" value="" style="edgeStyle=none;rounded=0;html=1;endArrow=block;endFill=1;strokeColor=#486C75;strokeWidth=2;fontColor=#365660;fontFamily=Helvetica;fontSize=13;labelBackgroundColor=#FFFFFF;exitX=0.5;exitY=1;entryX=0.5;entryY=0;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="upperCaption" parent="1" vertex="1" value="4 upper pulse lines&#10;via 12 wire loom" style="text;html=0;align=left;verticalAlign=middle;fontFamily=Helvetica;fontSize=13;fontColor=#365660;strokeColor=none;fillColor=none;">
+          <mxGeometry x="702" y="127" width="133" height="42" as="geometry" />
+        </mxCell>
+        <mxCell id="lowerCaption" parent="1" vertex="1" value="4 lower pulse lines" style="text;html=0;align=left;verticalAlign=middle;fontFamily=Helvetica;fontSize=13;fontColor=#365660;strokeColor=none;fillColor=none;">
+          <mxGeometry x="702" y="437" width="133" height="42" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

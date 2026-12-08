@@ -1,0 +1,2 @@
+(footprint "Mount_M1p2" (version 20260206) (generator "iss26a") (layer "F.Cu") (attr board_only exclude_from_bom exclude_from_pos_files)
+(pad "" np_thru_hole circle (at 0 0) (size 1.35 1.35) (drill 1.35) (layers "*.Cu" "*.Mask")))

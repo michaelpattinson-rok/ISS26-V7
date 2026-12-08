@@ -1,0 +1,1 @@
+(fp_lib_table (version 7) (lib (name "ISS26A") (type "KiCad") (uri "${KIPRJMOD}/../KiCad/ISS26A.pretty") (options "") (descr "ISS26A footprints")))

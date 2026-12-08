@@ -1,0 +1,6 @@
+.program mask_capture
+.wrap_target
+sample:
+    in pins, 8
+    jmp sample
+.wrap

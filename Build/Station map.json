@@ -1,0 +1,361 @@
+{
+  "view": "Look from +Z at the upward detector windows. MicroLab is at the page top. +X runs down the page and +Y runs right. X, Y and Z are in mm.",
+  "frame": "Mechanical/Fit/Three-part contract.json",
+  "reviewed_for": "Three part cassette design interface; confirm physical dimensions on specimens.",
+  "stations": [
+    {
+      "id": 1,
+      "position": "upper left",
+      "nominal_coupon": "PP",
+      "upper_gpio": 2,
+      "upper_contact": 4,
+      "upper_wire": 2,
+      "lower_gpio": 6,
+      "lower_contact": 8,
+      "center_host_xy_mm": [
+        70,
+        -8.8
+      ],
+      "coupon_z_mm": [
+        2.46075,
+        10.83925
+      ],
+      "coupon_thickness_mm": 8.3785,
+      "upper_pth_xy_mm": {
+        "1_A": [
+          67.45,
+          -8.8
+        ],
+        "2_CASE": [
+          70,
+          -11.35
+        ],
+        "3_K": [
+          72.55,
+          -8.8
+        ]
+      },
+      "lower_pth_xy_mm": {
+        "1_A": [
+          60.6,
+          -6.300000000000001
+        ],
+        "2_K": [
+          60.6,
+          -11.3
+        ]
+      }
+    },
+    {
+      "id": 2,
+      "position": "upper right",
+      "nominal_coupon": "Spectrum HDPE",
+      "upper_gpio": 3,
+      "upper_contact": 3,
+      "upper_wire": 3,
+      "lower_gpio": 7,
+      "lower_contact": 7,
+      "center_host_xy_mm": [
+        70,
+        8.8
+      ],
+      "coupon_z_mm": [
+        3.22245,
+        10.07755
+      ],
+      "coupon_thickness_mm": 6.8551,
+      "upper_pth_xy_mm": {
+        "1_A": [
+          67.45,
+          8.8
+        ],
+        "2_CASE": [
+          70,
+          6.25
+        ],
+        "3_K": [
+          72.55,
+          8.8
+        ]
+      },
+      "lower_pth_xy_mm": {
+        "1_A": [
+          60.6,
+          11.3
+        ],
+        "2_K": [
+          60.6,
+          6.300000000000001
+        ]
+      }
+    },
+    {
+      "id": 3,
+      "position": "lower left",
+      "nominal_coupon": "neat HDPE",
+      "upper_gpio": 4,
+      "upper_contact": 6,
+      "upper_wire": 5,
+      "lower_gpio": 8,
+      "lower_contact": 10,
+      "center_host_xy_mm": [
+        92,
+        -8.8
+      ],
+      "coupon_z_mm": [
+        2.68125,
+        10.61875
+      ],
+      "coupon_thickness_mm": 7.9375,
+      "upper_pth_xy_mm": {
+        "1_A": [
+          94.55,
+          -8.8
+        ],
+        "2_CASE": [
+          92,
+          -6.25
+        ],
+        "3_K": [
+          89.45,
+          -8.8
+        ]
+      },
+      "lower_pth_xy_mm": {
+        "1_A": [
+          101.4,
+          -11.3
+        ],
+        "2_K": [
+          101.4,
+          -6.300000000000001
+        ]
+      }
+    },
+    {
+      "id": 4,
+      "position": "lower right",
+      "nominal_coupon": "open",
+      "upper_gpio": 5,
+      "upper_contact": 5,
+      "upper_wire": 6,
+      "lower_gpio": 9,
+      "lower_contact": 9,
+      "center_host_xy_mm": [
+        92,
+        8.8
+      ],
+      "coupon_z_mm": null,
+      "coupon_thickness_mm": null,
+      "upper_pth_xy_mm": {
+        "1_A": [
+          94.55,
+          8.8
+        ],
+        "2_CASE": [
+          92,
+          11.35
+        ],
+        "3_K": [
+          89.45,
+          8.8
+        ]
+      },
+      "lower_pth_xy_mm": {
+        "1_A": [
+          101.4,
+          6.300000000000001
+        ],
+        "2_K": [
+          101.4,
+          11.3
+        ]
+      }
+    }
+  ],
+  "harness_in_pad_order": [
+    "GND",
+    "U1_RAW",
+    "U2_RAW",
+    "GND",
+    "U3_RAW",
+    "U4_RAW",
+    "GND",
+    "DB_3V3",
+    "DB_BIAS",
+    "UPPER_READY",
+    "SDA",
+    "SCL"
+  ],
+  "housekeeping": {
+    "sda_gpio": 10,
+    "scl_gpio": 11,
+    "arm_n_gpio": 12,
+    "combined_ready_gpio": 13,
+    "near_address": 72,
+    "far_address": 73,
+    "upper_area_address": 74
+  },
+  "host_key": 17,
+  "host_return": 18,
+  "host_reserved": [
+    19,
+    20,
+    21,
+    22
+  ],
+  "record": {
+    "bit_order": [
+      "U1",
+      "U2",
+      "U3",
+      "U4",
+      "L1",
+      "L2",
+      "L3",
+      "L4"
+    ],
+    "sample_rate_hz": 1000000,
+    "prompt_half_ticks": 50,
+    "shift_lower_ticks": 10000
+  },
+  "study": {
+    "coupon_side_mm": 15.5,
+    "chamfer_leg_mm": 3.0,
+    "area_mm2": 222.25,
+    "target_mass_g": 1.6759,
+    "target_areal_mass_g_cm2": 0.754060742407199,
+    "coupon_measured_mass_g": [
+      null,
+      null,
+      null
+    ],
+    "length_days": 30,
+    "coupon_center_host_z_mm": 6.65,
+    "exterior_z_mm": [
+      2.0,
+      17.5
+    ],
+    "active_proxy_z_mm": [
+      1.9,
+      16.0
+    ],
+    "active_proxy_gap_mm": 14.1,
+    "board_faces_host_z_mm": {
+      "lower": [
+        -1.6,
+        0
+      ],
+      "upper": [
+        12.35,
+        13.35
+      ]
+    }
+  },
+  "mechanical": {
+    "parts": [
+      "Detector and coupon holder",
+      "Daughterboard cross carrier",
+      "Opaque shell and desiccant pocket"
+    ],
+    "stock_thickness_mm": {
+      "motherboard": 1.6,
+      "daughterboard": 1.0
+    },
+    "package_window_direction": {
+      "upper": "+Z",
+      "lower": "+Z"
+    },
+    "upper_pin_offset_host_xy_mm_stations_1_2": {
+      "1_A": [
+        -2.55,
+        0
+      ],
+      "2_CASE": [
+        0,
+        -2.55
+      ],
+      "3_K": [
+        2.55,
+        0
+      ]
+    },
+    "upper_tab_direction_stations_1_2": [
+      -1,
+      1
+    ],
+    "stations_3_4_rotation_deg": 180,
+    "packet_design_envelope_mm": [
+      40,
+      30,
+      5
+    ],
+    "shell_fasteners": {
+      "type": "M2.5 × 6",
+      "quantity": 4,
+      "head_bearing_centers_xyz_mm": [
+        [
+          19.1,
+          -14.0,
+          7.3
+        ],
+        [
+          19.1,
+          14.0,
+          7.3
+        ],
+        [
+          112.75,
+          -14.0,
+          7.3
+        ],
+        [
+          112.75,
+          14.0,
+          7.3
+        ]
+      ],
+      "inward_downward_angle_deg": 15
+    },
+    "lower_detector_slide_mm": 0.8,
+    "upper_can_axial_radial_travel_mm": [
+      0.15,
+      0.27
+    ],
+    "mechanical_status": "Nominal registered geometry. Confirm on the received parts.",
+    "upper_can_downward_travel_mm": 0.148
+  },
+  "harness_geometry": {
+    "lower_x": 55.2,
+    "upper_x": 55.2,
+    "pitch": 1.5,
+    "pad_y": [
+      -8.25,
+      -6.75,
+      -5.25,
+      -3.75,
+      -2.25,
+      -0.75,
+      0.75,
+      2.25,
+      3.75,
+      5.25,
+      6.75,
+      8.25
+    ],
+    "upper_diameter_finished": 0.7,
+    "upper_land_diameter": 1.2,
+    "lower_top_hand_solder_pad_xy": [
+      2.0,
+      1.2
+    ],
+    "reserved_wire_OD": 0.8,
+    "reserved_bend_radius": 2.0,
+    "service_angle_deg": 90,
+    "candidate_initial_blank_length": 32,
+    "nominal_jacket_centerline_mm": 23.40937,
+    "terminal_to_terminal_centerline_mm": 26.3462,
+    "service_hostward_travel_mm": 3.35,
+    "checked_service_jacket_diameter_mm": 0.82
+  }
+}
