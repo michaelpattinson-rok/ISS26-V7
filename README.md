@@ -4,6 +4,7 @@ Four matched detector stations compare polypropylene, Spectrum HDPE, and neat HD
 
 | Start here | Files |
 | --- | --- |
+| Detection workflow | [Follow a hit from the silicon to the science record](Detection%20workflow.md) |
 | Circuit and layout | [Motherboard KiCad project](Motherboard/Motherboard.kicad_pro) · [Daughterboard KiCad project](Daughterboard/Daughterboard.kicad_pro) |
 | Signal flow and design rationale | [Editable Draw.io overview](V7%20Overview.drawio) · [Design decision](Design%20Decision.pdf) |
 | Board schematics | [Motherboard](Cool%20Images/Motherboard%20schematic.pdf) · [Daughterboard](Cool%20Images/Daughterboard%20schematic.pdf) |
